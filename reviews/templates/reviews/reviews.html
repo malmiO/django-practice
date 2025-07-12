@@ -1,0 +1,34 @@
+<h1>{{ page_title }}</h1>
+
+<h3>Rating 2 Reviews</h3>
+<ul>
+  {% for review in rating_2_reviews %}
+    <li>{{ review.owner.name }} - {{ review.comment }}</li>
+  {% empty %}
+    <li>No rating 2 reviews.</li>
+  {% endfor %}
+</ul>
+
+
+<h3>All Reviews</h3>
+<ul>
+  {% for review in reviews %}
+    <li>
+      <strong>Owner:</strong> {{ review.owner.name }} <br>
+      <strong>Rating:</strong> {{ review.rating }} <br>
+      <strong>Content:</strong> {{ review.content }} <br>
+      <em>Created at: {{ review.created_at }}</em>
+    </li>
+    <hr>
+  {% empty %}
+    <li>No reviews found.</li>
+  {% endfor %}
+</ul>
+
+<h1>Submit a Review</h1>
+
+<form method="POST">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Submit</button>
+</form>

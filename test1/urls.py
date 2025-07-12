@@ -5,8 +5,10 @@ from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('users/', include('users.urls')),
-    path('', include('lists.urls')),
+    path('/users', include('users.urls')),
+    path('list/', include('lists.urls')),
+    path('', include('reviews.urls')),
+    
 ]
 
 if settings.DEBUG:

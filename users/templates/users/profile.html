@@ -1,0 +1,22 @@
+<h1>{{ page_title }}</h1>
+
+<ul>
+  {% for profile in user_profiles %}
+    <li>
+      <strong>Name:</strong> {{ profile.name }} <br>
+      <strong>Username:</strong> {{ profile.username }} <br>
+      <strong>Email:</strong> {{ profile.email }} <br>
+      <strong>Phone:</strong> {{ profile.phone }}
+    </li>
+    <hr>
+  {% empty %}
+    <li>No profiles found.</li>
+  {% endfor %}
+</ul>
+
+<h2>Specific User</h2>
+<p><strong>Name:</strong> {{ specific_user.name }}</p>
+<p><strong>Username:</strong> {{ specific_user.username }}</p>
+<p><strong>Email:</strong> {{ specific_user.email }}</p>
+<p><strong>Phone:</strong> {{ specific_user.phone }}</p>
+

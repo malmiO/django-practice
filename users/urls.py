@@ -1,3 +1,6 @@
+from . import views
+from django.urls import path
+
 urlpatterns = [
-    # Define your URL patterns here
+    path('/users', views.profileView, name='users'),
 ]
