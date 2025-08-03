@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'users.apps.UsersConfig',
     'lists.apps.ListsConfig',
     'reviews.apps.ReviewsConfig',
+    
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
